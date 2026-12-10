@@ -1,7 +1,7 @@
 {
   "dealership": "Harris Mazda",
-  "generated_at": "2026-11-18T13:25:46",
-  "vehicle_count": 257,
+  "generated_at": "2026-12-09T22:34:56",
+  "vehicle_count": 251,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -191,17 +191,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Mazda Mazda3 Sport GT / SUNROOF / HEATED SEATS!!",
-      "vin": "3MZBN1M32JM209224",
-      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/used/f2135af0259f.html",
-      "year": 2018,
-      "make": "Mazda",
-      "model": "Mazda3",
-      "condition": "used",
-      "price": 19888.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2018 Toyota C-HR XLE FWD / HEATED SEATS / BACK UP CAMERA!!",
       "vin": "NMTKHMBX3JR032411",
       "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/used/dfadbbead006.html",
@@ -331,17 +320,6 @@
       "model": "Corolla",
       "condition": "used",
       "price": 20999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Volkswagen Tiguan Comfortline LEATHER / HEATED SEATS!!",
-      "vin": "3VV2B7AX8LM165479",
-      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/used/4a61ef1cc8d4.html",
-      "year": 2020,
-      "make": "Volkswagen",
-      "model": "Tiguan",
-      "condition": "used",
-      "price": 20499.0,
       "price_currency": "CAD"
     },
     {
@@ -485,17 +463,6 @@
       "model": "Spark",
       "condition": "used",
       "price": 15999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Ford F-150 Tremor 4x4 / HEATED SEATS / BLUETOOTH!!",
-      "vin": "1FTEW1E83NFA86742",
-      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/used/004513d2e59f.html",
-      "year": 2022,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 58999.0,
       "price_currency": "CAD"
     },
     {
@@ -796,17 +763,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Mazda CX-5 Kuro AWD / HEATED SEATS / BLUETOOTH!!",
-      "vin": "JM3KFBCM9R0389906",
-      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/used/9ab7ac3c5502.html",
-      "year": 2024,
-      "make": "Mazda",
-      "model": "CX-5",
-      "condition": "used",
-      "price": 36999.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2024 Mazda CX-50 GT AWD/ SUNROOF / HEATED SEATS!!",
       "vin": "7MMVABDM1RN193190",
       "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/used/b878840151ae.html",
@@ -989,17 +945,6 @@
       "model": "CX-5",
       "condition": "used",
       "price": 37999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Mazda CX-5 GX AWD / BACK UP CAMERA / HEATED SEATS!!",
-      "vin": "JM3KFBBL4S0654990",
-      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/used/a49883a17725.html",
-      "year": 2025,
-      "make": "Mazda",
-      "model": "CX-5",
-      "condition": "used",
-      "price": 31696.0,
       "price_currency": "CAD"
     },
     {
@@ -1329,7 +1274,7 @@
       "make": "Mazda",
       "model": "CX-30",
       "condition": "new",
-      "price": 43835.0,
+      "price": 43585.0,
       "price_currency": "CAD"
     },
     {
@@ -1340,7 +1285,7 @@
       "make": "Mazda",
       "model": "CX-30",
       "condition": "new",
-      "price": 40935.0,
+      "price": 40685.0,
       "price_currency": "CAD"
     },
     {
@@ -1351,40 +1296,7 @@
       "make": "Mazda",
       "model": "CX-30",
       "condition": "new",
-      "price": -500.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Mazda CX-30 GS AWD / HEATED SEATS / BACK UP CAMERA!!",
-      "vin": "3MVDMBCL1TM214843",
-      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/cb7b9ae9b8fd.html",
-      "year": 2026,
-      "make": "Mazda",
-      "model": "CX-30",
-      "condition": "new",
-      "price": 34885.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Mazda CX-30 GT AWD / HEATED SEATS / SUNROOF!!",
-      "vin": "3MVDMBDL3TM225891",
-      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/84250b3f10a1.html",
-      "year": 2026,
-      "make": "Mazda",
-      "model": "CX-30",
-      "condition": "new",
-      "price": 40935.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Mazda CX-30 GS / AWD / HEATED SEATS / BLUETOOTH!!",
-      "vin": "3MVDMBCL3TM226847",
-      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/bfd124f176be.html",
-      "year": 2026,
-      "make": "Mazda",
-      "model": "CX-30",
-      "condition": "new",
-      "price": 34885.0,
+      "price": 36885.0,
       "price_currency": "CAD"
     },
     {
@@ -1399,14 +1311,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Mazda CX-30 GT",
+      "name": "2026 Mazda CX-30 GT AWD / HEATED SEATS / LEATHER!!",
       "vin": "3MVDMBDL0TM238758",
       "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/6bc09e970225.html",
       "year": 2026,
       "make": "Mazda",
       "model": "CX-30",
       "condition": "new",
-      "price": 40685.0,
+      "price": 40435.0,
       "price_currency": "CAD"
     },
     {
@@ -1421,14 +1333,69 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Mazda CX-5 GT PR AWD / LEATHER / NAVIGATION!!",
-      "vin": "JM3KMDHA6T0117580",
-      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/2df5e8e38c9e.html",
+      "name": "2026 Mazda CX-30 GS AWD / HEATED SEATS / BLUETOOTH!!",
+      "vin": "3MVDMBCL7TM249855",
+      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/2d33d3357e6b.html",
       "year": 2026,
       "make": "Mazda",
-      "model": "CX-5",
+      "model": "CX-30",
       "condition": "new",
-      "price": 48946.0,
+      "price": 36885.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Mazda CX-30 GS AWD / HEATED SEATS  / BACKUP CAMERA!!",
+      "vin": "3MVDMBCL5TM248395",
+      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/ffdb98d3fba8.html",
+      "year": 2026,
+      "make": "Mazda",
+      "model": "CX-30",
+      "condition": "new",
+      "price": 36885.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Mazda CX-30 GX AWD / HEATED SEATS / BACKUP CAMERA!!",
+      "vin": "3MVDMBBLXTM249527",
+      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/49c87601b5bd.html",
+      "year": 2026,
+      "make": "Mazda",
+      "model": "CX-30",
+      "condition": "new",
+      "price": 32385.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Mazda CX-30 GS AWD / HEATED SEATS / WIRELESS CHARGING PAD!!",
+      "vin": "3MVDMBCL1TM246711",
+      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/3430d4bc3a95.html",
+      "year": 2026,
+      "make": "Mazda",
+      "model": "CX-30",
+      "condition": "new",
+      "price": 36885.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Mazda CX-30 GS AWD / HEATED SEATS / WIRELESS CHARGING PAD!!",
+      "vin": "3MVDMBCL7TM248060",
+      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/f8cf462d1ab7.html",
+      "year": 2026,
+      "make": "Mazda",
+      "model": "CX-30",
+      "condition": "new",
+      "price": 34685.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Mazda CX-30 GS AWD / BACKUP CAMERA / HEATED SEATS!!",
+      "vin": "3MVDMBCL4TM249487",
+      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/8b99e937a6de.html",
+      "year": 2026,
+      "make": "Mazda",
+      "model": "CX-30",
+      "condition": "new",
+      "price": 34385.0,
       "price_currency": "CAD"
     },
     {
@@ -1440,17 +1407,6 @@
       "model": "CX-5",
       "condition": "new",
       "price": 41446.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Mazda CX-5 GX AWD / HEATED SEATS / BACK UP CAMERA!!",
-      "vin": "JM3KMAHA7T0119661",
-      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/b49073cf6b76.html",
-      "year": 2026,
-      "make": "Mazda",
-      "model": "CX-5",
-      "condition": "new",
-      "price": 38196.0,
       "price_currency": "CAD"
     },
     {
@@ -1538,7 +1494,7 @@
       "make": "Mazda",
       "model": "CX-5",
       "condition": "new",
-      "price": 41446.0,
+      "price": 41196.0,
       "price_currency": "CAD"
     },
     {
@@ -1549,18 +1505,7 @@
       "make": "Mazda",
       "model": "CX-5",
       "condition": "new",
-      "price": 38546.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Mazda CX-5 GS AWD / HEATED SEATS / BACK UP CAMERA!!",
-      "vin": "JM3KMBHA8T0155624",
-      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/db0adf9fee1c.html",
-      "year": 2026,
-      "make": "Mazda",
-      "model": "CX-5",
-      "condition": "new",
-      "price": 41496.0,
+      "price": 38296.0,
       "price_currency": "CAD"
     },
     {
@@ -1571,7 +1516,7 @@
       "make": "Mazda",
       "model": "CX-5",
       "condition": "new",
-      "price": 38446.0,
+      "price": 38196.0,
       "price_currency": "CAD"
     },
     {
@@ -1582,7 +1527,7 @@
       "make": "Mazda",
       "model": "CX-5",
       "condition": "new",
-      "price": 41596.0,
+      "price": 41346.0,
       "price_currency": "CAD"
     },
     {
@@ -1593,7 +1538,7 @@
       "make": "Mazda",
       "model": "CX-5",
       "condition": "new",
-      "price": 41496.0,
+      "price": 41246.0,
       "price_currency": "CAD"
     },
     {
@@ -1604,18 +1549,7 @@
       "make": "Mazda",
       "model": "CX-5",
       "condition": "new",
-      "price": 41196.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Mazda CX-5 GT PA AWD / NAVIGATION / SUNROOF!!",
-      "vin": "JM3KMCHA8T0176110",
-      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/611dd459ad84.html",
-      "year": 2026,
-      "make": "Mazda",
-      "model": "CX-5",
-      "condition": "new",
-      "price": 46446.0,
+      "price": 40946.0,
       "price_currency": "CAD"
     },
     {
@@ -1626,7 +1560,7 @@
       "make": "Mazda",
       "model": "CX-5",
       "condition": "new",
-      "price": 41196.0,
+      "price": 40946.0,
       "price_currency": "CAD"
     },
     {
@@ -1637,7 +1571,7 @@
       "make": "Mazda",
       "model": "CX-5",
       "condition": "new",
-      "price": 46696.0,
+      "price": 46446.0,
       "price_currency": "CAD"
     },
     {
@@ -1648,7 +1582,7 @@
       "make": "Mazda",
       "model": "CX-5",
       "condition": "new",
-      "price": 41496.0,
+      "price": 41246.0,
       "price_currency": "CAD"
     },
     {
@@ -1659,18 +1593,7 @@
       "make": "Mazda",
       "model": "CX-5",
       "condition": "new",
-      "price": 38446.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Mazda CX-5 GT PR AWD / LEATHER / NAVIGATION!!",
-      "vin": "JM3KMDHA4T0186395",
-      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/84b9c5ccca72.html",
-      "year": 2026,
-      "make": "Mazda",
-      "model": "CX-5",
-      "condition": "new",
-      "price": 49096.0,
+      "price": 38196.0,
       "price_currency": "CAD"
     },
     {
@@ -1681,7 +1604,7 @@
       "make": "Mazda",
       "model": "CX-5",
       "condition": "new",
-      "price": 41196.0,
+      "price": 40946.0,
       "price_currency": "CAD"
     },
     {
@@ -1693,17 +1616,6 @@
       "model": "CX-5",
       "condition": "new",
       "price": 41196.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Mazda CX-5 GT PA AWD / LEATHER / NAVIGATION!!",
-      "vin": "JM3KMCHA9T0188900",
-      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/267a379c80a8.html",
-      "year": 2026,
-      "make": "Mazda",
-      "model": "CX-5",
-      "condition": "new",
-      "price": 46496.0,
       "price_currency": "CAD"
     },
     {
@@ -1737,17 +1649,6 @@
       "model": "CX-5",
       "condition": "new",
       "price": 41696.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Mazda CX-5 GS AWD / HEATED SEATS / BACK UP CAMERA!!",
-      "vin": "JM3KMBHA8T0181074",
-      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/67f062278013.html",
-      "year": 2026,
-      "make": "Mazda",
-      "model": "CX-5",
-      "condition": "new",
-      "price": 41446.0,
       "price_currency": "CAD"
     },
     {
@@ -1861,17 +1762,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Mazda CX-5 GS AWD / NAVIGATION / HEATED SEATS!!",
-      "vin": "JM3KMBHA6T0211625",
-      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/f42a780d57f8.html",
-      "year": 2026,
-      "make": "Mazda",
-      "model": "CX-5",
-      "condition": "new",
-      "price": 41346.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Mazda CX-5 GT AWD / PANORAMIC SUNROOF / LEATHER!!",
       "vin": "JM3KMDHA4T0215314",
       "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/35bb35aee85d.html",
@@ -1880,17 +1770,6 @@
       "model": "CX-5",
       "condition": "new",
       "price": 48846.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Mazda CX-5 GX AWD / BACK UP CAMERA / HEATED SEATS!!",
-      "vin": "JM3KMAHA6T0213448",
-      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/9f84087f77c0.html",
-      "year": 2026,
-      "make": "Mazda",
-      "model": "CX-5",
-      "condition": "new",
-      "price": 38196.0,
       "price_currency": "CAD"
     },
     {
@@ -1960,17 +1839,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Mazda CX-5 GX AWD / LANE ASSIST / HEATED SEATS!!",
-      "vin": "JM3KMAHA6T0239001",
-      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/8e986d2a335c.html",
-      "year": 2026,
-      "make": "Mazda",
-      "model": "CX-5",
-      "condition": "new",
-      "price": 38196.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Mazda CX-5 GS AWD / HEATED SEATS / NAVIGATION!!",
       "vin": "JM3KMBHA6T0232121",
       "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/b223de8438dc.html",
@@ -1990,6 +1858,17 @@
       "model": "CX-5",
       "condition": "new",
       "price": 49196.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Mazda CX-5 GS AWD / LEATHER / BACK UP CAMERA!!",
+      "vin": "JM3KMBHA4T0111555",
+      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/18d48634da5d.html",
+      "year": 2026,
+      "make": "Mazda",
+      "model": "CX-5",
+      "condition": "new",
+      "price": 41346.0,
       "price_currency": "CAD"
     },
     {
@@ -2073,6 +1952,17 @@
       "name": "2026 Mazda CX-70 MHEV GT-P AWD / HEATED SEATS / SUNROOF!!",
       "vin": "JM3KJDHC0T1209935",
       "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/b4d204fcf91d.html",
+      "year": 2026,
+      "make": "Mazda",
+      "model": "CX-70 MHEV",
+      "condition": "new",
+      "price": 58953.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Mazda CX-70 MHEV GT-P AWD / LEATHER / NAVIGATION!!",
+      "vin": "JM3KJDHC5T1212717",
+      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/4874a257a984.html",
       "year": 2026,
       "make": "Mazda",
       "model": "CX-70 MHEV",
@@ -2166,17 +2056,6 @@
       "model": "CX-70 PHEV",
       "condition": "new",
       "price": 69353.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Mazda CX-70 PHEV GT AWD / LEATHER / NAVIGATION!!",
-      "vin": "JM3KJDHA8T1213147",
-      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/24744f3f6178.html",
-      "year": 2026,
-      "make": "Mazda",
-      "model": "CX-70 PHEV",
-      "condition": "new",
-      "price": 62303.0,
       "price_currency": "CAD"
     },
     {
@@ -2345,17 +2224,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Mazda CX-90 PHEV Signature NAVIGATION / ROOF/ COOLED S",
-      "vin": "JM3KKEHA6T1367939",
-      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/7ef4215e2650.html",
-      "year": 2026,
-      "make": "Mazda",
-      "model": "CX-90 PHEV",
-      "condition": "new",
-      "price": 70425.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Mazda CX-90 PHEV GT AWD / LEATHER / NAVIGATION!!",
       "vin": "JM3KKDHA9T1375771",
       "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/88cf6d2b1266.html",
@@ -2364,17 +2232,6 @@
       "model": "CX-90 PHEV",
       "condition": "new",
       "price": 62225.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Mazda CX-90 PHEV GT AWD CAPTAINS CHAIRS / LEATHER / NAVIGATION!!",
-      "vin": "JM3KKDHA2T1390290",
-      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/19a95f5acee8.html",
-      "year": 2026,
-      "make": "Mazda",
-      "model": "CX-90 PHEV",
-      "condition": "new",
-      "price": 62625.0,
       "price_currency": "CAD"
     },
     {
@@ -2543,17 +2400,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Mazda Mazda3 Sedan GT AWD / LEATHER / NAVIGATION!!",
-      "vin": "JM1BPBDL2T1879293",
-      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/7f0cc663e194.html",
-      "year": 2026,
-      "make": "Mazda",
-      "model": "Mazda3",
-      "condition": "new",
-      "price": 38290.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Mazda Mazda3 Sedan GS AWD / HEATED SEATS / BACK UP CAMERA!!",
       "vin": "JM1BPBCL9T1881155",
       "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/a25d3dc45f8c.html",
@@ -2587,17 +2433,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Mazda Mazda3 Sedan GS FWD / LEATHER / BACK UP CAMERA!!",
-      "vin": "3MZBPACL1TM514339",
-      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/918b4a2cc107.html",
-      "year": 2026,
-      "make": "Mazda",
-      "model": "Mazda3",
-      "condition": "new",
-      "price": 30290.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Mazda Mazda3 Sedan GS / FWD / BACKUP CAM / HEATED SEATS!!",
       "vin": "3MZBPBCLXTM514698",
       "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/58aaa5bf9f92.html",
@@ -2628,17 +2463,6 @@
       "model": "Mazda3",
       "condition": "new",
       "price": 34596.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Mazda Mazda3 Sedan GX",
-      "vin": "3MZBPABL6TM517707",
-      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/68bf910aaa04.html",
-      "year": 2026,
-      "make": "Mazda",
-      "model": "Mazda3",
-      "condition": "new",
-      "price": 27190.0,
       "price_currency": "CAD"
     },
     {
@@ -2686,17 +2510,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Mazda Mazda3 Sport GS AWD / HEATED SEATS / BACK UP CAMERA!!",
-      "vin": "JM1BPBLL3T1882463",
-      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/33b0a024062b.html",
-      "year": 2026,
-      "make": "Mazda",
-      "model": "Mazda3",
-      "condition": "new",
-      "price": 35040.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Mazda Mazda3 Sport GT w/Turbo AWD / LEATHER / NAVIGATION!!",
       "vin": "JM1BPBMY9T1886446",
       "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/37758c36662c.html",
@@ -2719,25 +2532,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Mazda Mazda3 Sport GS AWD / BACK UP CAMERA / HEATED SEATS!!",
-      "vin": "JM1BPBLL8T1903761",
-      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/02f85b3fb0d4.html",
+      "name": "2026 Mazda Mazda3 Sport GT AWD / HEATED SEATS / SUNROOF!!",
+      "vin": "JM1BPBML2T1884073",
+      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/bd5ca81f4ec8.html",
       "year": 2026,
       "make": "Mazda",
       "model": "Mazda3",
       "condition": "new",
-      "price": 35240.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Mazda Mazda3 Sport GS AWD / BACK UP CAMERA / HEATED SEATS!!",
-      "vin": "JM1BPBLL0T1910512",
-      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/30764ea01b6a.html",
-      "year": 2026,
-      "make": "Mazda",
-      "model": "Mazda3",
-      "condition": "new",
-      "price": 34740.0,
+      "price": 39040.0,
       "price_currency": "CAD"
     },
     {
@@ -2786,17 +2588,6 @@
     },
     {
       "name": "2027 Mazda CX-5 GT AWD / HEATED SEATS / SUNROOF!!",
-      "vin": "JM3KMDHA3V0243446",
-      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/1c97c35b0223.html",
-      "year": 2027,
-      "make": "Mazda",
-      "model": "CX-5",
-      "condition": "new",
-      "price": 49646.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Mazda CX-5 GT AWD / HEATED SEATS / SUNROOF!!",
       "vin": "JM3KMDHA7V0247659",
       "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/7f35061e2481.html",
       "year": 2027,
@@ -2826,6 +2617,149 @@
       "model": "CX-5",
       "condition": "new",
       "price": 49946.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Mazda CX-5 GX AWD / HEATED SEATS / TOUCHSCREEN!!",
+      "vin": "JM3KMAHA7V0252469",
+      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/960a6138cdcc.html",
+      "year": 2027,
+      "make": "Mazda",
+      "model": "CX-5",
+      "condition": "new",
+      "price": 39446.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Mazda CX-5 GS AWD / HEATED SEATS / TOUCHSCREEN!!",
+      "vin": "JM3KMBHA5V0254842",
+      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/ab3f8575b6dc.html",
+      "year": 2027,
+      "make": "Mazda",
+      "model": "CX-5",
+      "condition": "new",
+      "price": 42446.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Mazda CX-5 GT AWD / HEATED SEATS /SUNROOF!!",
+      "vin": "JM3KMDHA2V0243373",
+      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/dfac9d401483.html",
+      "year": 2027,
+      "make": "Mazda",
+      "model": "CX-5",
+      "condition": "new",
+      "price": 49646.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Mazda CX-5 GX AWD / HEATED SEATS / TOUCHSCREEN!!",
+      "vin": "JM3KMAHA7V0258224",
+      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/e7bf111c9096.html",
+      "year": 2027,
+      "make": "Mazda",
+      "model": "CX-5",
+      "condition": "new",
+      "price": 39046.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Mazda CX-5 GS AWD / HEATED SEATS / BACKUP CAMERA!!",
+      "vin": "JM3KMBHA8V0258612",
+      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/e3c7c1c4666a.html",
+      "year": 2027,
+      "make": "Mazda",
+      "model": "CX-5",
+      "condition": "new",
+      "price": 42396.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Mazda CX-5 GS AWD / HEATED SEATS / BACKUP CAMERA!!",
+      "vin": "JM3KMBHA3V0257500",
+      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/63c063121698.html",
+      "year": 2027,
+      "make": "Mazda",
+      "model": "CX-5",
+      "condition": "new",
+      "price": 42446.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Mazda CX-5 GT AWD / BACKUP CAMERA / HEATED SEATS!!",
+      "vin": "JM3KMCHA4V0257608",
+      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/7f5f76ab3a5e.html",
+      "year": 2027,
+      "make": "Mazda",
+      "model": "CX-5",
+      "condition": "new",
+      "price": 45446.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Mazda CX-5 GT AWD / HEATED SEATS / SUNROOF!!",
+      "vin": "JM3KMCHA4V0258600",
+      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/478151bac3f8.html",
+      "year": 2027,
+      "make": "Mazda",
+      "model": "CX-5",
+      "condition": "new",
+      "price": 45446.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Mazda CX-5 GX AWD / HEATED SEATS / BACKUP CAMERA!!",
+      "vin": "JM3KMAHA1V0257084",
+      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/60bfb4d14b15.html",
+      "year": 2027,
+      "make": "Mazda",
+      "model": "CX-5",
+      "condition": "new",
+      "price": 39546.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Mazda CX-5 GS AWD / HEATED SEATS / BACKUP CAMERA!!",
+      "vin": "JM3KMBHA8V0258741",
+      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/644de3edfc78.html",
+      "year": 2027,
+      "make": "Mazda",
+      "model": "CX-5",
+      "condition": "new",
+      "price": 42446.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Mazda CX-5 GS AWD / HEATED SEATS / POWER TAILGATE!!",
+      "vin": "JM3KMBHA1V0257012",
+      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/4303e5b54631.html",
+      "year": 2027,
+      "make": "Mazda",
+      "model": "CX-5",
+      "condition": "new",
+      "price": 42396.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Mazda CX-5 GT AWD / HEATED SEATS / SUNROOF!!",
+      "vin": "JM3KMDHA5V0262919",
+      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/c39e38560026.html",
+      "year": 2027,
+      "make": "Mazda",
+      "model": "CX-5",
+      "condition": "new",
+      "price": 49896.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Mazda CX-5 GT AWD / HEATED SEATS / SUNROOF!!",
+      "vin": "JM3KMDHA9V0262776",
+      "url": "https://willyml1979-dotcom.github.io/harris-mazda-mirror/new/ad0160e0c8be.html",
+      "year": 2027,
+      "make": "Mazda",
+      "model": "CX-5",
+      "condition": "new",
+      "price": 49896.0,
       "price_currency": "CAD"
     }
   ]
